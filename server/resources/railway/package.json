@@ -1,0 +1,12 @@
+{
+  "name": "amozaCyberNet",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Railway relay for amozaCyberNet",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
